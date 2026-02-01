@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="./index.css">
+</head>
+<body>
+    <div>
+    <h1> Caculator </h1>
+    <p>Please input your number in the blank</p>
+    
+    <label for="number1">Number 1</label>
+    <input type="number" name="number1" id="number1"><br>
+    <label for="number2">Number 2</label>
+    <input type="number" name="number2" id="number2"><br>
+
+    
+        
+    <button onclick="sumNumber()">Click me</button>
+    <h1 id="header">Result</h1>
+    <script>
+
+        function sumNumber(){
+
+        let number1 = document.getElementById('number1').value;
+        let number2 = document.getElementById('number2').value;
+
+        let result = Number(number1)+Number(number2);
+        document.getElementById('header').innerText = result;
+
+        }
+
+        
+    </script>
+    </div>
+
+</body>
+</html>
